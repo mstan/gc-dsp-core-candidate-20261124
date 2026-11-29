@@ -27,3 +27,17 @@ execution. These sources retain their imported licenses. Engine extraction does
 not itself establish Wii DMA, audio or native execution compatibility.
 
 Private candidate default: native/HLE services. Root CMake requires the declared pinned native dependency targets; it never silently selects the reference provider. Existing accuracy sources remain behind the explicit `lle` build selection. See the paired qualification attachment for a real standalone component build.
+
+## Used by
+
+No public repository pins this dated extraction snapshot today. Ongoing development is in [mstan/gc-dsp-core](https://github.com/mstan/gc-dsp-core).
+
+---
+
+<p align="center">
+  <sub><b>R.A.I.D. — Retro AI Development</b> · a Discord for AI-assisted retro reverse-engineering, decomp &amp; recomp</sub>
+</p>
+
+<p align="center">
+  <a href="https://discord.gg/Ad9BwSzctP"><img src=".github/raid-discord.png" alt="Join the Retro AI Development (R.A.I.D.) Discord" width="200"></a>
+</p>
